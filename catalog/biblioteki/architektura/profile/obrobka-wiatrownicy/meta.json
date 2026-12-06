@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Profil obróbki wiatrownicy",
+    "en": "Verge flashing profile"
+  },
+  "subtitle": {
+    "pl": "Obróbka blacharska z kapinosem, 35 × 88 mm",
+    "en": "Sheet-metal flashing with drip, 35 × 88 mm"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Profile"
+  ],
+  "description": {
+    "pl": "Rodzina profilu do wiatrownicy systemowej (Dachy: Wiatrownice): obróbka blacharska krawędzi szczytowej z kapinosem. Wczytaj do projektu i wskaż jako Profil we właściwościach typu wiatrownicy.",
+    "en": "Profile family for a system fascia (Roofs: Fascias): sheet-metal verge flashing with a drip edge. Load it into the project and pick it as the Profile in the fascia type properties."
+  }
+}

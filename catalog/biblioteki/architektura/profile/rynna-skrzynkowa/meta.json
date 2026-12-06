@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Profil rynny skrzynkowej",
+    "en": "Box gutter profile"
+  },
+  "subtitle": {
+    "pl": "Kwadratowy przekrój 150 × 100 mm",
+    "en": "Square section 150 × 100 mm"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Profile"
+  ],
+  "description": {
+    "pl": "Rodzina profilu do rynny systemowej (Dachy: Rynny): przekrój skrzynkowy 150 × 100 mm z zawiniętym rantem od frontu. Wczytaj do projektu i wskaż jako Profil we właściwościach typu rynny.",
+    "en": "Profile family for a system gutter (Roofs: Gutters): 150 × 100 mm box section with a rolled front bead. Load it into the project and pick it as the Profile in the gutter type properties."
+  }
+}

@@ -4,11 +4,15 @@
     "en": "Cat"
   },
   "subtitle": {
-    "pl": "Model kota",
-    "en": "Cat model"
+    "pl": "Śpiący kot, 476 × 370 × 123 mm",
+    "en": "Sleeping cat, 476 × 370 × 123 mm"
   },
   "category": "Architektura",
   "subTags": [
     "Komponenty"
-  ]
+  ],
+  "description": {
+    "pl": "Model zwiniętego, śpiącego kota do ożywienia wizualizacji i przekrojów. Rodzina Model ogólny z gładką geometrią importowaną z OBJ, punkt wstawienia w środku podstawy, materiał _PAAS_Kot (biały).",
+    "en": "A curled-up sleeping cat to bring renders and sections to life. Generic Model family with smooth geometry imported from OBJ, insertion point at the centre of the base, material _PAAS_Kot (white)."
+  }
 }

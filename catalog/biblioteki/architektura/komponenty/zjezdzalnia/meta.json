@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Zjeżdżalnia rurowa",
+    "en": "Tube slide"
+  },
+  "subtitle": {
+    "pl": "Spiralna, Ø 1100, wys. 4,3 m",
+    "en": "Spiral, Ø 1100, 4.3 m high"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Komponenty"
+  ],
+  "description": {
+    "pl": "Spiralna zjeżdżalnia rurowa z wejściem i wylotem, gabaryt 2612 × 2310 × 4317 mm. Rodzina Model ogólny z bryłą stałą (bez wymiarów sterowanych parametrami), punkt wstawienia w środku podstawy. Materiał ustawiany parametrem typu „Materiał”, domyślnie _PAAS_Tworzywo niebieskie.",
+    "en": "Spiral tube slide with entrance and exit, overall 2612 × 2310 × 4317 mm. Generic Model family with fixed geometry (no parametric dimensions), insertion point at the centre of the base. Material set by the \"Materiał\" type parameter, default _PAAS_Tworzywo niebieskie."
+  }
+}

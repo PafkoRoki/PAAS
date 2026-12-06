@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Dachówka",
+    "en": "Roof tile"
+  },
+  "subtitle": {
+    "pl": "Panel ściany osłonowej, 200 × 330 mm",
+    "en": "Curtain panel, 200 × 330 mm"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Dachy"
+  ],
+  "description": {
+    "pl": "Pojedyncza dachówka jako panel ściany osłonowej: szerokość 200 mm, długość 330 mm, grubość 20 mm, ułożona z zakładem. Służy do modelowania pokrycia dachówką na systemie lub ścianie osłonowej. Materiał Dachówka.",
+    "en": "A single roof tile as a curtain panel: 200 mm wide, 330 mm long, 20 mm thick, laid with an overlap. For modelling tiled roofing on a curtain system or curtain wall. Material Dachówka."
+  }
+}

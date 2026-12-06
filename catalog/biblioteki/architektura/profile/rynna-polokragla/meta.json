@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Profil rynny półokrągłej",
+    "en": "Half-round gutter profile"
+  },
+  "subtitle": {
+    "pl": "Ø 125 mm, z rantem usztywniającym",
+    "en": "Ø 125 mm, with a stiffening bead"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Profile"
+  ],
+  "description": {
+    "pl": "Rodzina profilu do rynny systemowej (Dachy: Rynny): rynna półokrągła Ø 125 mm z zawiniętym rantem i hakiem od frontu. Wczytaj do projektu i wskaż jako Profil we właściwościach typu rynny.",
+    "en": "Profile family for a system gutter (Roofs: Gutters): Ø 125 mm half-round gutter with a rolled bead and front hook. Load it into the project and pick it as the Profile in the gutter type properties."
+  }
+}
