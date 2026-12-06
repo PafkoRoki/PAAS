@@ -1,18 +1,18 @@
 {
   "title": {
-    "pl": "Kanał wentylacyjny 140 × 140",
-    "en": "Ventilation duct 140 × 140"
+    "pl": "Pustak Alfa 190 × 190 – wentylacja",
+    "en": "Alfa block 190 × 190 – ventilation"
   },
   "subtitle": {
-    "pl": "Pustak kominowy 190 × 190 mm",
-    "en": "Chimney block 190 × 190 mm"
+    "pl": "Kanał 140 × 140 mm",
+    "en": "Duct 140 × 140 mm"
   },
   "category": "Architektura",
   "subTags": [
     "Kominy"
   ],
   "description": {
-    "pl": "Pustak kominowy 190 × 190 mm z kanałem wentylacji grawitacyjnej 140 × 140 mm o zaokrąglonych narożach, wys. 4000 mm, materiał Pustak Alfa. Rodzina Model ogólny.",
-    "en": "Chimney block 190 × 190 mm with a 140 × 140 mm natural ventilation duct with rounded corners, 4000 mm high, material Pustak Alfa. Generic Model family."
+    "pl": "Pustak kominowy typu Alfa 190 × 190 mm z kanałem wentylacji grawitacyjnej 140 × 140 mm o zaokrąglonych narożach, wys. 4000 mm, materiał Pustak Alfa. Rodzina Model ogólny.",
+    "en": "Alfa-type chimney block 190 × 190 mm with a 140 × 140 mm natural ventilation duct with rounded corners, 4000 mm high, material Pustak Alfa. Generic Model family."
   }
 }

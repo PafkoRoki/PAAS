@@ -1,18 +1,18 @@
 {
   "title": {
-    "pl": "Kanał spalinowy (gaz) Ø 120",
-    "en": "Gas flue Ø 120"
+    "pl": "Pustak Alfa 190 × 190 – spalinowy (gaz)",
+    "en": "Alfa block 190 × 190 – gas flue"
   },
   "subtitle": {
-    "pl": "Pustak kominowy 190 × 190 mm",
-    "en": "Chimney block 190 × 190 mm"
+    "pl": "Kanał okrągły Ø 120 mm",
+    "en": "Round flue Ø 120 mm"
   },
   "category": "Architektura",
   "subTags": [
     "Kominy"
   ],
   "description": {
-    "pl": "Pustak kominowy 190 × 190 mm z okrągłym kanałem Ø 120 mm, wys. 4000 mm, materiał Pustak Alfa. W rzucie symbol kanału spalinowego od kotła gazowego: okrąg przekreślony po przekątnej. Rodzina Model ogólny.",
-    "en": "Chimney block 190 × 190 mm with a round Ø 120 mm flue, 4000 mm high, material Pustak Alfa. Plan symbol of a gas boiler flue: a circle crossed diagonally. Generic Model family."
+    "pl": "Pustak kominowy typu Alfa 190 × 190 mm z okrągłym kanałem spalinowym Ø 120 mm od kotła gazowego, wys. 4000 mm, materiał Pustak Alfa. W rzucie symbol: okrąg przekreślony po przekątnej. Rodzina Model ogólny.",
+    "en": "Alfa-type chimney block 190 × 190 mm with a round Ø 120 mm flue for a gas boiler, 4000 mm high, material Pustak Alfa. Plan symbol: a circle crossed diagonally. Generic Model family."
   }
 }
