@@ -13,21 +13,6 @@ przygotowane według polskich norm rysunku budowlanego i gotowe do pobrania.
 
 <br>
 
-<table>
-  <tr>
-    <td width="25%"><img src="public/catalog/biblioteki/opisz/oznaczenia/oznaczenie-pomieszczenia/thumb.jpg" alt="Oznaczenie pomieszczenia"></td>
-    <td width="25%"><img src="public/catalog/biblioteki/opisz/wymiary/wymiar/thumb.jpg" alt="Linie wymiarowe"></td>
-    <td width="25%"><img src="public/catalog/wzory/modelowe/cegla-df-flamandzkie/thumb.jpg" alt="Wiązanie flamandzkie cegły DF"></td>
-    <td width="25%"><img src="public/catalog/wzory/kreslarskie/beton/thumb.jpg" alt="Wzór wypełnienia: beton"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Oznaczenie pomieszczenia</sub></td>
-    <td align="center"><sub>Style wymiarowania</sub></td>
-    <td align="center"><sub>Wiązanie flamandzkie, cegła DF</sub></td>
-    <td align="center"><sub>Wypełnienie: beton</sub></td>
-  </tr>
-</table>
-
 ## Zawartość
 
 | Dział | Co zawiera | Pliki |
