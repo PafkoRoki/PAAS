@@ -98,7 +98,7 @@ a {
   min-width: 100vw;
   color: #f0f0f0;
   box-sizing: border-box;
-  padding: 2rem 0;
+  padding: 1.25rem 0;
   position: relative;
   left: 50%;
   transform: translateX(-50%);

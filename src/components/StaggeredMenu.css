@@ -338,6 +338,11 @@
   opacity: var(--sm-num-opacity, 0);
 }
 
+/* Separator items (no link) get no number */
+.sm-panel-list[data-numbering] .sm-panel-item:not([href])::after {
+  content: none;
+}
+
 @media (max-width: 1024px) {
   .staggered-menu-panel {
     width: 100%;

@@ -8,9 +8,8 @@ import { useLanguage } from "./i18n/useLanguage";
 import "./App.css";
 
 const socialItems: StaggeredMenuSocialItem[] = [
-  { label: "Facebook", link: "https://pl-pl.facebook.com/Pafkoroki" },
-  { label: "Instagram", link: "https://www.instagram.com/pafkoroki" },
   { label: "GitHub", link: "https://github.com/pafkoroki" },
+  { label: "Behance", link: "https://www.behance.net/pawerokicki" },
 ];
 
 function App() {
@@ -19,7 +18,9 @@ function App() {
   // Hash-only links keep ?lang= in the URL and don't reload the page.
   const menuItems: StaggeredMenuItem[] = [
     { label: t.nav.library, ariaLabel: t.nav.libraryAria, link: "#library" },
-    { label: t.nav.contact, ariaLabel: t.nav.contactAria, link: "#contact" },
+    { label: t.nav.families, ariaLabel: t.nav.familiesAria, link: "#rodziny" },
+    { label: t.nav.materials, ariaLabel: t.nav.materialsAria, link: "#materialy" },
+    { label: t.nav.patterns, ariaLabel: t.nav.patternsAria, link: "#wzory" },
     { label: "__________" },
   ];
 
@@ -56,7 +57,7 @@ function App() {
         <Catalog items={items} title="P A A S" />
       </div>
 
-      <footer className="footer" id="contact">
+      <footer className="footer">
         <Footer />
       </footer>
     </>

@@ -57,6 +57,8 @@ export function highlightParts(text: string, words: string[]) {
 // ==========================
 
 export interface Selection {
+  /** "Rodziny": every tab except the material and pattern sections. */
+  group?: typeof FAMILIES;
   tab?: string;
   panel?: string;
   subTag?: string;
@@ -94,7 +96,11 @@ export function buildRibbon(items: CatalogItem[]): TabNode[] {
 /** Keys for "does anything match here?" checks: tab, tab/panel, tab/panel/subTag. */
 export const ribbonKey = (...parts: string[]) => parts.join("/");
 
+export const FAMILIES = "Rodziny";
+const NOT_FAMILIES = ["Materiały", "Wzory"];
+
 export const inSelection = (item: CatalogItem, sel: Selection) =>
+  (!sel.group || !NOT_FAMILIES.includes(item.tab)) &&
   (!sel.tab || item.tab === sel.tab) &&
   (!sel.panel || item.panel === sel.panel) &&
   (!sel.subTag || item.subTags.includes(sel.subTag));

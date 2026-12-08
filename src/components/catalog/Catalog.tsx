@@ -1,13 +1,20 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import type { CatalogItem } from "../../catalog";
 import { useLanguage } from "../../i18n/useLanguage";
 import CatalogModal from "./CatalogModal";
 import CatalogResults, { type CatalogView } from "./CatalogResults";
 import CatalogRibbon from "./CatalogRibbon";
-import { inSelection, matchesQuery, queryWords, type Selection } from "./search";
+import { FAMILIES, inSelection, matchesQuery, queryWords, type Selection } from "./search";
 import "./Catalog.css";
 
 const VIEW_KEY = "paas-catalog-view";
+
+/** Menu links (`#rodziny`, `#materialy`, `#wzory`) that open the catalogue filtered. */
+const HASH_SELECTIONS: Record<string, Selection> = {
+  rodziny: { group: FAMILIES },
+  materialy: { tab: "Materiały" },
+  wzory: { tab: "Wzory" },
+};
 
 function readView(): CatalogView {
   try {
@@ -34,6 +41,23 @@ export default function Catalog({ items, title }: CatalogProps) {
     const id = new URLSearchParams(window.location.search).get("e");
     return items.find((item) => item.id === id) ?? null;
   });
+
+  // Apply a menu link, then drop the hash so the same link works again later.
+  useEffect(() => {
+    const apply = () => {
+      const next = HASH_SELECTIONS[window.location.hash.slice(1)];
+      if (!next) return;
+      setSelection(next);
+      setQuery("");
+      const url = new URL(window.location.href);
+      url.hash = "";
+      window.history.replaceState(null, "", url);
+      document.getElementById("library")?.scrollIntoView({ behavior: "smooth" });
+    };
+    apply();
+    window.addEventListener("hashchange", apply);
+    return () => window.removeEventListener("hashchange", apply);
+  }, []);
 
   const words = useMemo(() => queryWords(query), [query]);
   const matching = useMemo(

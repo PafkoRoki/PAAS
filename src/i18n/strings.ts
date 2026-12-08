@@ -11,9 +11,13 @@ const pl = {
 
   nav: {
     library: "BIBLIOTEKA",
-    contact: "KONTAKT",
     libraryAria: "Przejdź do biblioteki",
-    contactAria: "Kontakt",
+    families: "RODZINY",
+    familiesAria: "Pokaż rodziny",
+    materials: "MATERIAŁY",
+    materialsAria: "Pokaż materiały",
+    patterns: "WZORY",
+    patternsAria: "Pokaż wzory",
   },
 
   menu: {
@@ -53,11 +57,6 @@ const pl = {
     comingSoon: "PLIK WKRÓTCE",
     close: "Zamknij",
   },
-
-  footer: {
-    callAria: "Zadzwoń",
-    emailAria: "Napisz e-mail",
-  },
 };
 
 export type Strings = typeof pl;
@@ -67,9 +66,13 @@ const en: Strings = {
 
   nav: {
     library: "LIBRARY",
-    contact: "CONTACT",
     libraryAria: "Go to the library",
-    contactAria: "Contact",
+    families: "FAMILIES",
+    familiesAria: "Show families",
+    materials: "MATERIALS",
+    materialsAria: "Show materials",
+    patterns: "PATTERNS",
+    patternsAria: "Show patterns",
   },
 
   menu: {
@@ -108,11 +111,6 @@ const en: Strings = {
     download: (ext: string) => `DOWNLOAD .${ext} FILE`,
     comingSoon: "FILE COMING SOON",
     close: "Close",
-  },
-
-  footer: {
-    callAria: "Call",
-    emailAria: "Send an e-mail",
   },
 };
 

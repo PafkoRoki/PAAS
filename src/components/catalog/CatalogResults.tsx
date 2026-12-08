@@ -37,6 +37,14 @@ export default function CatalogResults({
           <button type="button" onClick={() => onSelect({})}>
             {t.catalog.all}
           </button>
+          {selection.group && (
+            <>
+              <span aria-hidden="true">›</span>
+              <button type="button" onClick={() => onSelect({ group: selection.group })}>
+                {term(selection.group)}
+              </button>
+            </>
+          )}
           {selection.tab && (
             <>
               <span aria-hidden="true">›</span>
