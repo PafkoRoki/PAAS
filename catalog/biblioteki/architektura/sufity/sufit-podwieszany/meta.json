@@ -4,11 +4,15 @@
     "en": "Suspended ceiling"
   },
   "subtitle": {
-    "pl": "Siniat NIDA",
-    "en": "Siniat NIDA"
+    "pl": "Siniat NIDA Expert, 2 × 12,5 mm",
+    "en": "Siniat NIDA Expert, 2 × 12.5 mm"
   },
   "category": "Architektura",
   "subTags": [
     "Sufity"
-  ]
+  ],
+  "description": {
+    "pl": "Zabudowa z dwóch płyt gipsowo-kartonowych Siniat NIDA Expert 12,5 mm na profilach CD z wełną mineralną 150 mm, łącznie 176 mm. Zapisana jako typ dachu podstawowego „Nida WP/CD/12,5 - Expert”, więc da się nią modelować także skosy poddasza. Plik .rvt z typem do przeniesienia przez Zarządzaj → Przenieś standardy projektu.",
+    "en": "Two layers of Siniat NIDA Expert 12.5 mm plasterboard on CD profiles with 150 mm mineral wool, 176 mm in total. Stored as the basic roof type \"Nida WP/CD/12,5 - Expert\", so it also works for sloped attic ceilings. An .rvt file with the type, to bring in via Manage → Transfer Project Standards."
+  }
 }

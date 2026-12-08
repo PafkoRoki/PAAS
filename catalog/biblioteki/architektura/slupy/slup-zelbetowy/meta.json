@@ -1,14 +1,18 @@
 {
   "title": {
-    "pl": "Słup żelbetowy",
-    "en": "Reinforced concrete column"
+    "pl": "Słup żelbetowy kwadratowy",
+    "en": "Square reinforced concrete column"
   },
   "subtitle": {
-    "pl": "Słup żelbetowy",
-    "en": "Reinforced concrete column"
+    "pl": "Kwadratowy lub prostokątny, krawędzie ostre, zaokrąglone lub fazowane",
+    "en": "Square or rectangular, sharp, rounded or chamfered edges"
   },
   "category": "Architektura",
   "subTags": [
     "Słupy"
-  ]
+  ],
+  "description": {
+    "pl": "Parametryczna rodzina Słup konstrukcyjny o przekroju kwadratowym lub prostokątnym: Szerokość i Głębokość, typy 25×25 do 40×60. Parametry typu: Zaokrąglone krawędzie + Promień zaokrąglenia (łuk styczny, ciągłość G1) albo Fazowane krawędzie + Faza 45°; bez zaznaczenia krawędzie są ostre, przy obu wygrywa zaokrąglenie. Wysokość od poziomu do poziomu, materiał _PAAS_Żel-Bet (parametr Materiał konstrukcyjny).",
+    "en": "Parametric Structural Column family with a square or rectangular section: Width and Depth, types 25×25 to 40×60. Type parameters: Rounded edges + fillet radius (tangent arc, G1 continuity) or Chamfered edges + 45° chamfer; with neither ticked the edges are sharp, with both the rounding wins. Level-to-level height, material _PAAS_Żel-Bet (Structural Material parameter)."
+  }
 }

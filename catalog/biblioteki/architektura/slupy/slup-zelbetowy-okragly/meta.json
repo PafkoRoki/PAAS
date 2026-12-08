@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Słup żelbetowy okrągły",
+    "en": "Round reinforced concrete column"
+  },
+  "subtitle": {
+    "pl": "Parametryczny, Ø250–Ø600",
+    "en": "Parametric, Ø250–Ø600"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Słupy"
+  ],
+  "description": {
+    "pl": "Parametryczna rodzina Słup konstrukcyjny o przekroju kołowym. Parametr Średnica steruje promieniem i płaszczyznami odniesienia, typy Ø250, Ø300, Ø350, Ø400, Ø500, Ø600. Wysokość od poziomu do poziomu, materiał _PAAS_Żel-Bet (parametr Materiał konstrukcyjny).",
+    "en": "Parametric Structural Column family with a circular section. The Diameter parameter drives the radius and reference planes, types Ø250, Ø300, Ø350, Ø400, Ø500, Ø600. Level-to-level height, material _PAAS_Żel-Bet (Structural Material parameter)."
+  }
+}
