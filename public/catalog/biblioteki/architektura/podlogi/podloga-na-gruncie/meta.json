@@ -1,14 +1,18 @@
 {
   "title": {
-    "pl": "Podłoga na gruncie",
+    "pl": "Posadzka na gruncie",
     "en": "Slab on grade"
   },
   "subtitle": {
-    "pl": "Podłoga na gruncie",
-    "en": "Slab on grade"
+    "pl": "Gres, jastrych, XPS 200 mm, podsypka – 680 mm",
+    "en": "Tiles, screed, 200 mm XPS, gravel bed – 680 mm"
   },
   "category": "Architektura",
   "subTags": [
     "Podłogi"
-  ]
+  ],
+  "description": {
+    "pl": "Typ stropu „Posadzka na gruncie”, łącznie 680 mm. Warstwy od góry: płytki gresowe 15 mm, klej 5 mm, jastrych cementowy 60 mm, papa, XPS 200 mm, papa, podkład betonowy 100 mm, podsypka żwirowa zagęszczana mechanicznie 300 mm. Plik .rvt z typem do przeniesienia przez Zarządzaj → Przenieś standardy projektu.",
+    "en": "Floor type \"Posadzka na gruncie\", 680 mm in total. Layers from the top: 15 mm porcelain tiles, 5 mm adhesive, 60 mm cement screed, bitumen felt, 200 mm XPS, bitumen felt, 100 mm concrete base, 300 mm mechanically compacted gravel bed. An .rvt file with the type, to bring in via Manage → Transfer Project Standards."
+  }
 }

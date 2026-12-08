@@ -4,11 +4,15 @@
     "en": "Standing seam roof"
   },
   "subtitle": {
-    "pl": "Dach na rąbek stojący",
-    "en": "Standing seam roof"
+    "pl": "Rheinzink, panel 530 mm",
+    "en": "Rheinzink, 530 mm panel"
   },
   "category": "Architektura",
   "subTags": [
     "Dachy"
-  ]
+  ],
+  "description": {
+    "pl": "Typ dachu podstawowego z pokryciem z blachy na rąbek stojący Rheinzink (panel 530 mm, prePATINA). Warstwy od góry: blacha 1 mm, deskowanie 24 mm, szczelina wentylacyjna na kontrłatach 40 mm, membrana wiatroizolacyjna. Plik .rvt z typem do przeniesienia przez Zarządzaj → Przenieś standardy projektu.",
+    "en": "Basic roof type with Rheinzink standing seam metal cladding (530 mm panel, prePATINA). Layers from the top: 1 mm metal sheet, 24 mm timber boarding, 40 mm ventilated gap on counter battens, breather membrane. An .rvt file with the type, to bring in via Manage → Transfer Project Standards."
+  }
 }

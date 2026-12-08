@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Izolacja – papa",
+    "en": "Membrane – roofing felt"
+  },
+  "subtitle": {
+    "pl": "Element szczegółu oparty na linii",
+    "en": "Line-based detail component"
+  },
+  "category": "Opisz",
+  "subTags": [
+    "Detale"
+  ],
+  "description": {
+    "pl": "Symbol izolacji z papy do rysunków detali i przekrojów: czarny pas z białymi przerwami. Rysujesz go jak linię (element szczegółu oparty na linii), a segmenty powtarzają się same wzdłuż długości. Parametry instancji: Grubosc (domyślnie 5 mm) i Szer (domyślnie 30 mm; wzór powtarza się co 2 × Szer).",
+    "en": "Roofing felt / membrane symbol for detail drawings and sections: a black band with white gaps. Draw it like a line (line-based detail component); the segments repeat along its length automatically. Instance parameters: Grubosc (thickness, default 5 mm) and Szer (default 30 mm; the pattern repeats every 2 × Szer)."
+  }
+}

@@ -323,6 +323,17 @@ const frame = (
   </>
 );
 
+// Slab with a membrane strip (black band with white gaps) on top
+const detail = (
+  <>
+    {box([0, 0, 0, 1, 1, 0.3], CONCRETE)}
+    {box([0, 0, 0.3, 1, 1, 0.4], "#3c3c3c")}
+    {[0.12, 0.46, 0.8].map((x) => (
+      <g key={x}>{line([[x, 1, 0.35], [x + 0.14, 1, 0.35]], 1.1, "#fff")}</g>
+    ))}
+  </>
+);
+
 const generic = box([0.25, 0.25, 0, 0.75, 0.75, 0.5]);
 
 const SHAPES: Record<string, ReactNode> = {
@@ -345,6 +356,7 @@ const SHAPES: Record<string, ReactNode> = {
   Nachylenia: slope,
   Oznaczenia: tag,
   Font: font,
+  Detale: detail,
 };
 
 // ==========================

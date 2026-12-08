@@ -4,11 +4,15 @@
     "en": "Solbet wall + EPS"
   },
   "subtitle": {
-    "pl": "Ściana murowana dwuwarstwowa",
-    "en": "Two-layer masonry wall"
+    "pl": "Solbet Optimal 240 mm + styropian EPS 150 mm + tynk 15 mm",
+    "en": "Solbet Optimal 240 mm + EPS 150 mm + 15 mm plaster"
   },
   "category": "Architektura",
   "subTags": [
     "Ściany"
-  ]
+  ],
+  "description": {
+    "pl": "Ściana dwuwarstwowa modelowana jako dwie osobne ściany: konstrukcja z bloczków Solbet Optimal 500 (240 mm) z tynkiem wewnętrznym 15 mm (typ „PAAS Solbet Optimal 240 + tynk 15”) i ocieplenie ze styropianu EPS (150 mm, typ „PAAS Styropian EPS 150”, materiał _PAAS_Styropian ze wzorem przekroju PAAS). Plik .rvt z obydwoma typami do przeniesienia przez Zarządzaj → Przenieś standardy projektu.",
+    "en": "Two-layer wall modelled as two separate walls: Solbet Optimal 500 aerated concrete blocks (240 mm) with 15 mm internal plaster (type \"PAAS Solbet Optimal 240 + tynk 15\") and EPS insulation (150 mm, type \"PAAS Styropian EPS 150\", material _PAAS_Styropian with the PAAS cut pattern). An .rvt file with both types, to bring in via Manage → Transfer Project Standards."
+  }
 }
