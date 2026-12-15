@@ -56,15 +56,6 @@ const pl = {
     download: (ext: string) => `POBIERZ PLIK .${ext}`,
     comingSoon: "PLIK WKRÓTCE",
     close: "Zamknij",
-    views: {
-      aksonometria: "Aksonometria z cięciem",
-      "przekroj-pionowy": "Przekrój pionowy",
-      "przekroj-poziomy": "Przekrój poziomy",
-      elewacja: "Elewacja",
-      "elewacja-zewn": "Elewacja zewnętrzna",
-      "elewacja-wewn": "Elewacja wewnętrzna",
-      "widok-z-gory": "Widok z góry",
-    } as Record<string, string>,
   },
 };
 
@@ -120,15 +111,6 @@ const en: Strings = {
     download: (ext: string) => `DOWNLOAD .${ext} FILE`,
     comingSoon: "FILE COMING SOON",
     close: "Close",
-    views: {
-      aksonometria: "Axonometric cutaway",
-      "przekroj-pionowy": "Vertical section",
-      "przekroj-poziomy": "Horizontal section",
-      elewacja: "Elevation",
-      "elewacja-zewn": "Exterior elevation",
-      "elewacja-wewn": "Interior elevation",
-      "widok-z-gory": "Top view",
-    },
   },
 };
 

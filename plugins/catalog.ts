@@ -16,8 +16,8 @@ import type {
  *
  * Each folder that contains a `meta.json` is one catalogue item. Next to it:
  *   thumb.(jpg|png|webp)   – card thumbnail (optional, falls back to the first image)
- *   any other image        – modal gallery after the thumbnail, sorted by name;
- *                            name it `NN-<view>.jpg` (e.g. 01-przekroj-pionowy.jpg) to get a caption
+ *   any other image        – modal gallery after the thumbnail, sorted by name
+ *                            (e.g. 01-przekroj-pionowy.jpg, 02-przekroj-poziomy.jpg, 03-elewacja.jpg)
  *   .rfa/.rvt/.ttf/...     – downloadable files
  *
  * `public/catalog/terms.json` translates category, sub-tag and tab names (Polish → English).

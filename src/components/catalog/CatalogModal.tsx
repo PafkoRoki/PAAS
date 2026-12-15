@@ -2,16 +2,6 @@ import React, { useEffect, useRef } from "react";
 import { assetUrl, formatSize, type CatalogItem } from "../../catalog";
 import { useLanguage } from "../../i18n/useLanguage";
 
-/**
- * Caption for a gallery image. Extra images are named `NN-<view>.jpg`; when there are any,
- * the thumbnail goes first and is the axonometric cutaway.
- */
-function viewCaption(src: string, index: number, count: number, views: Record<string, string>): string | undefined {
-  const name = src.split("/").pop() ?? "";
-  if (/^thumb\./i.test(name)) return count > 1 ? views.aksonometria : undefined;
-  return views[name.replace(/\.[^.]+$/, "").replace(/^\d+-/, "")];
-}
-
 export default function CatalogModal({ item, onClose }: { item: CatalogItem; onClose: () => void }) {
   const { lang, t, term } = useLanguage();
   const galleryRef = useRef<HTMLDivElement | null>(null);
@@ -28,6 +18,21 @@ export default function CatalogModal({ item, onClose }: { item: CatalogItem; onC
       window.removeEventListener("keydown", onKey);
     };
   }, [onClose]);
+
+  // Mouse wheel scrolls the gallery sideways; at either end the page scrolls as usual.
+  useEffect(() => {
+    const el = galleryRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+      const max = el.scrollWidth - el.clientWidth;
+      if (max <= 0 || (delta < 0 && el.scrollLeft <= 0) || (delta > 0 && el.scrollLeft >= max - 1)) return;
+      e.preventDefault();
+      el.scrollLeft += delta;
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, []);
 
   const onMouseDown = (e: React.MouseEvent<HTMLDivElement>) => {
     isDown.current = true;
@@ -65,15 +70,11 @@ export default function CatalogModal({ item, onClose }: { item: CatalogItem; onC
             onMouseUp={onMouseUp}
             onMouseLeave={onMouseUp}
           >
-            {item.images.map((img, i) => {
-              const caption = viewCaption(img, i, item.images.length, t.catalog.views);
-              return (
-                <figure className="gallery-slide" key={img}>
-                  <img src={assetUrl(img)} alt={caption ?? `${item.title[lang]} ${i + 1}`} decoding="async" />
-                  {caption && <figcaption>{caption}</figcaption>}
-                </figure>
-              );
-            })}
+            {item.images.map((img, i) => (
+              <div className="gallery-slide" key={img}>
+                <img src={assetUrl(img)} alt={`${item.title[lang]} ${i + 1}`} decoding="async" />
+              </div>
+            ))}
           </div>
         )}
 
