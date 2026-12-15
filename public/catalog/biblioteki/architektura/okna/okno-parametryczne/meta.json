@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Okno parametryczne",
+    "en": "Parametric window"
+  },
+  "subtitle": {
+    "pl": "Jednoskrzydłowe, RU / uchylne / stałe, 1–3 szyby, parapety, roleta",
+    "en": "Single sash, tilt-turn / tilt / fixed, 1–3 panes, sills, roller shutter"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Okna"
+  ],
+  "description": {
+    "pl": "Okno jednoskrzydłowe do ściany. Typ: Szerokość i Wysokość otworu, sposób otwierania (Stałe, Rozwierne lewe, Rozwierne prawe, Uchylne – rozwierne + uchylne daje uchylno-rozwierne), Liczba szyb (1–3), szerokość ramy i skrzydła, głębokość ramy, wymiar skrzynki rolety. Egzemplarz: Parapet zewnętrzny, Parapet wewnętrzny i Roleta (tak/nie), wysięgi parapetów i osadzenie ramy w ścianie. Z roletą skrzynka zajmuje górę otworu, a okno robi się niższe. Na elewacji symbol otwierania z wierzchołkiem po stronie zawiasów (lewe = zawiasy po lewej, widok od wewnątrz). Typy: 600 × 600 uchylne, 900 × 1500 RU lewe i prawe, 1200 × 1500 RU lewe, 1500 × 1500 stałe.",
+    "en": "Single-sash wall window. Type: opening Width and Height, opening method (Fixed, Side-hung left, Side-hung right, Tilt – side-hung + tilt gives tilt-and-turn), number of panes (1–3), frame and sash width, frame depth, roller shutter box size. Instance: exterior sill, interior sill and roller shutter (yes/no), sill projections and frame position in the wall. With the shutter on, the box takes the top of the opening and the window gets shorter. In elevation the opening symbol points to the hinge side (left = hinges on the left, seen from inside). Types: 600 × 600 tilt, 900 × 1500 tilt-turn left and right, 1200 × 1500 tilt-turn left, 1500 × 1500 fixed."
+  }
+}
