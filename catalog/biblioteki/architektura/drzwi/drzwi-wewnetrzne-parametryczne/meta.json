@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Drzwi wewnętrzne parametryczne",
+    "en": "Parametric interior door"
+  },
+  "subtitle": {
+    "pl": "Rozwierne, dwuskrzydłowe, przesuwne, chowane; ościeżnica regulowana / stała / ukryta",
+    "en": "Swing, double, sliding, pocket; adjustable / fixed / concealed frame"
+  },
+  "category": "Architektura",
+  "subTags": [
+    "Drzwi"
+  ],
+  "description": {
+    "pl": "Jedna rodzina drzwi wewnętrznych z opcjami włączanymi parametrami. Wymiary: podajesz Szerokość i Wysokość w świetle, a otwór w murze liczy się sam z grubości ościeżnicy i luzów montażowych (drzwi 80 → otwór 900 × 2070). Ościeżnica: regulowana (obejmuje całą grubość ściany i sama się do niej dopasowuje, opaski z obu stron), stała (schowana w otworze, głębokość do ustawienia), ukryta (zlicowana ze ścianą, w kolorze ściany, bez opasek) albo bez ościeżnicy. Otwieranie: rozwierne, dwuskrzydłowe, przesuwne naścienne (skrzydło na ścianie z maskownicą toru), przesuwne chowane w ścianę (kaseta zaznaczona w rzucie linią przerywaną) albo przejście bez skrzydła. Dodatki: opaska wewnętrzna i zewnętrzna osobno (egzemplarz), przeszklenie z regulowaną ramką, podcięcie wentylacyjne, kratka wentylacyjna, próg, klamka (egzemplarz), wysokość klamki. Rzut: skrzydło z łukiem otwierania, strzałka dla przesuwnych; stronę zawiasów i kierunek otwierania zmieniasz strzałkami w rzucie. Elewacja wg polskiej konwencji: linie od zawiasów, wierzchołek trójkąta przy klamce. Typy: 60, 70, 80, 90, 100, 80 przeszklone, 80 łazienkowe, 80 ościeżnica stała, 80 ościeżnica ukryta, 140 dwuskrzydłowe, 80 przesuwne naścienne, 80 przesuwne chowane w ścianę, 90 przejście.",
+    "en": "One interior door family with options switched by parameters. Size: enter the clear Width and Height and the wall opening is calculated from the frame and fitting gaps (door 80 → 900 × 2070 opening). Frame: adjustable (wraps the whole wall thickness and follows it, architraves on both sides), fixed (set inside the opening, adjustable depth), concealed (flush with the wall, wall colour, no architraves) or no frame. Opening: side-hung, double, sliding on the wall (leaf on the wall face with a track cover), pocket (cassette shown dashed in plan) or opening without a leaf. Extras: interior and exterior architrave separately (instance), glazing with adjustable border, ventilation undercut, ventilation grille, threshold, handle (instance), handle height. Plan: leaf with swing arc, arrow for sliding doors; hinge side and swing direction are flipped with the plan arrows. Elevation follows the Polish convention: lines start at the hinges, the triangle apex points to the handle. Types: 60, 70, 80, 90, 100, 80 glazed, 80 bathroom, 80 fixed frame, 80 concealed frame, 140 double, 80 sliding on wall, 80 pocket, 90 opening."
+  }
+}
