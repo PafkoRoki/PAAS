@@ -324,6 +324,34 @@ const frame = (
 );
 
 // Slab with a membrane strip (black band with white gaps) on top
+// Grid line with a round head standing on a slab
+const grid = (() => {
+  const ring: P3[] = Array.from({ length: 24 }, (_, i) => {
+    const a = (i / 24) * Math.PI * 2;
+    return [0.5 + 0.2 * Math.cos(a), 0.5, 0.74 + 0.2 * Math.sin(a)];
+  });
+  return (
+    <>
+      {box([0.1, 0.35, 0, 0.9, 0.65, 0.1], CONCRETE)}
+      {line([[0.5, 0.5, 0.1], [0.5, 0.5, 0.54]], 0.7, STROKE, "3 1.5 0.6 1.5")}
+      {face(ring, "#fff")}
+      {planeText([0.5, 0.5, 0.67], "A", 7.5, "middle")}
+    </>
+  );
+})();
+
+// Standing drawing sheet with a title block
+const template = (
+  <>
+    {face([[0.08, 0.5, 0.05], [0.92, 0.5, 0.05], [0.92, 0.5, 0.95], [0.08, 0.5, 0.95]], "#fff")}
+    {line([[0.14, 0.5, 0.11], [0.86, 0.5, 0.11], [0.86, 0.5, 0.89], [0.14, 0.5, 0.89], [0.14, 0.5, 0.11]], 0.5)}
+    {line([[0.52, 0.5, 0.11], [0.52, 0.5, 0.3], [0.86, 0.5, 0.3]], 0.5)}
+    {line([[0.26, 0.5, 0.42], [0.26, 0.5, 0.8]], 0.5, STROKE, "2 1 0.5 1")}
+    {line([[0.2, 0.5, 0.6], [0.78, 0.5, 0.6]], 0.5, STROKE, "2 1 0.5 1")}
+    {planeText([0.69, 0.5, 0.17], "PAAS", 4.5, "middle")}
+  </>
+);
+
 const detail = (
   <>
     {box([0, 0, 0, 1, 1, 0.3], CONCRETE)}
@@ -357,6 +385,8 @@ const SHAPES: Record<string, ReactNode> = {
   Oznaczenia: tag,
   Font: font,
   Detale: detail,
+  Osie: grid,
+  Szablony: template,
 };
 
 // ==========================
