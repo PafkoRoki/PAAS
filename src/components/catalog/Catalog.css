@@ -784,7 +784,22 @@
   cursor: grabbing;
 }
 
+.gallery-slide {
+  margin: 0;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+.gallery-slide figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #666;
+}
+
 .gallery-slide img {
+  display: block;
   height: 500px;
   object-fit: contain;
   pointer-events: none; /* 🔑 NAJWAŻNIEJSZE */

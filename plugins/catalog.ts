@@ -16,7 +16,8 @@ import type {
  *
  * Each folder that contains a `meta.json` is one catalogue item. Next to it:
  *   thumb.(jpg|png|webp)   – card thumbnail (optional, falls back to the first image)
- *   any other image        – modal gallery, sorted by name
+ *   any other image        – modal gallery after the thumbnail, sorted by name;
+ *                            name it `NN-<view>.jpg` (e.g. 01-przekroj-pionowy.jpg) to get a caption
  *   .rfa/.rvt/.ttf/...     – downloadable files
  *
  * `public/catalog/terms.json` translates category, sub-tag and tab names (Polish → English).
@@ -112,7 +113,7 @@ function readItem(catalogDir: string, itemDir: string, publicDir: string, config
     description: localize(meta.description),
     order: meta.order,
     thumbnail: thumbnail ?? images[0] ?? null,
-    images: images.length ? images : thumbnail ? [thumbnail] : [],
+    images: thumbnail && images.length ? [thumbnail, ...images] : images.length ? images : thumbnail ? [thumbnail] : [],
     files
   };
 }
