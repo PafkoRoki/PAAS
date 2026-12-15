@@ -1,0 +1,18 @@
+{
+  "title": {
+    "pl": "Symbol osi",
+    "en": "Grid head"
+  },
+  "subtitle": {
+    "pl": "Okrągły grot, ISOCPEUR pogrubiony, przeźroczyste tło",
+    "en": "Round head, ISOCPEUR bold, transparent background"
+  },
+  "category": "Opisz",
+  "subTags": [
+    "Osie"
+  ],
+  "description": {
+    "pl": "Symbol osi siatki: okrąg Ø 10 mm, nazwa osi w ISOCPEUR 4 mm, pogrubiona, na przeźroczystym tle. Wczytaj rodzinę do projektu, a potem w typie osi (Siatka → Edytuj typ) wybierz „PAAS_Symbol_Osi” jako „Symbol”. Gotowy typ osi „PAAS_Os” z grotami na obu końcach jest już w szablonie PAAS.",
+    "en": "Grid head: Ø 10 mm circle, grid name in ISOCPEUR 4 mm, bold, on a transparent background. Load the family into the project, then in the grid type (Grid → Edit Type) pick \"PAAS_Symbol_Osi\" as the \"Symbol\". A ready \"PAAS_Os\" grid type with heads at both ends is already in the PAAS template."
+  }
+}
